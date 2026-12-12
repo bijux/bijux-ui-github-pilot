@@ -1,9 +1,9 @@
 import assert from 'node:assert/strict';
 import { spawnSync } from 'node:child_process';
-import { cp, mkdir, readFile, writeFile } from 'node:fs/promises';
+import { cp, mkdir, readFile, unlink, writeFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
 
-const image = 'ghcr.io/bijux/bijux-ui@sha256:1261f123c9ff2f7550bc1a056620bca0b156d634b984d80bb4d7ee003d3a545c';
+const image = 'ghcr.io/bijux/bijux-ui@sha256:b60e0475ca5002ed0213c8bbf7b04f0d0359798ffbf03c62a8b3f55cae620d15';
 const project = resolve('artifacts/project');
 await mkdir(resolve(project, 'artifacts'), { recursive: true });
 await cp('docs', resolve(project, 'docs'), { recursive: true });
@@ -43,6 +43,13 @@ const search: unknown = JSON.parse(rawSearch);
 assert.ok(Array.isArray(search) && search.some((item: unknown) => typeof item === 'object' && item !== null && 'title' in item && item.title === 'Pilot documentation'));
 assert.ok(search.some((item: unknown) => typeof item === 'object' && item !== null && 'text' in item && typeof item.text === 'string' && item.text.includes('<script>synthetic & example</script>')));
 assert.match(await readFile(resolve(project, 'artifacts/site/search.html'), 'utf8'), /search-runtime\.js/);
+const legacyConfig = resolve(project, 'mkdocs.yml');
+await writeFile(legacyConfig, 'site_name: Legacy\nplugins:\n  - search\n');
+const legacy = run(['check', '--project', '/project', '--site', 'artifacts/site']);
+assert.notEqual(legacy.status, null);
+assert.notEqual(legacy.status, 0);
+assert.match(legacy.stderr, /MkDocs configuration.*not supported/);
+await unlink(legacyConfig);
 const source = resolve(project, 'docs/index.md');
 await writeFile(source, `${await readFile(source, 'utf8')}\nChanged after build.\n`);
 const stale = run(['check', '--project', '/project', '--site', 'artifacts/site']);
