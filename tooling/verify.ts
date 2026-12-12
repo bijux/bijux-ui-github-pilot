@@ -3,7 +3,7 @@ import { spawnSync } from 'node:child_process';
 import { cp, mkdir, readFile, writeFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
 
-const image = 'ghcr.io/bijux/bijux-ui@sha256:f6ae36e7bdbc93016bac8de9c7e4b6d18297724089997a8eb3c1c856430bcd93';
+const image = 'ghcr.io/bijux/bijux-ui@sha256:523bca0eb9cf168018133437ad4b976605f154dd27f52f3f7641f0f8383ad773';
 const project = resolve('artifacts/project');
 await mkdir(resolve(project, 'artifacts'), { recursive: true });
 await cp('docs', resolve(project, 'docs'), { recursive: true });
@@ -37,6 +37,9 @@ assert.match(html, /class="table-align-right"/);
 assert.match(html, /<track kind="captions" src="clip\.vtt" srclang="en" label="English">/);
 assert.deepEqual(await readFile(resolve(project, 'artifacts/site/clip.mp4')), video);
 assert.equal(await readFile(resolve(project, 'artifacts/site/clip.vtt'), 'utf8'), captions);
+const search: unknown = JSON.parse(await readFile(resolve(project, 'artifacts/site/search-index.json'), 'utf8'));
+assert.ok(Array.isArray(search) && search.some((item: unknown) => typeof item === 'object' && item !== null && 'title' in item && item.title === 'Pilot documentation'));
+assert.match(await readFile(resolve(project, 'artifacts/site/search.html'), 'utf8'), /search-runtime\.js/);
 const source = resolve(project, 'docs/index.md');
 await writeFile(source, `${await readFile(source, 'utf8')}\nChanged after build.\n`);
 const stale = run(['check', '--project', '/project', '--site', 'artifacts/site']);
