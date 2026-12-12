@@ -1,3 +1,8 @@
+---
+description: Synthetic evidence
+review_scope: Synthetic example
+---
+
 # Pilot documentation
 
 This synthetic page exercises a pinned Bijux UI image.

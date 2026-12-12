@@ -3,7 +3,7 @@ import { spawnSync } from 'node:child_process';
 import { cp, mkdir, readFile, writeFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
 
-const image = 'ghcr.io/bijux/bijux-ui@sha256:8e57b26466e809d41454e0ca8b2a074e0127085176277b72ac24b29f1f028897';
+const image = 'ghcr.io/bijux/bijux-ui@sha256:f6ae36e7bdbc93016bac8de9c7e4b6d18297724089997a8eb3c1c856430bcd93';
 const project = resolve('artifacts/project');
 await mkdir(resolve(project, 'artifacts'), { recursive: true });
 await cp('docs', resolve(project, 'docs'), { recursive: true });
@@ -31,6 +31,8 @@ assert.match(html, /language-mermaid/);
 assert.match(html, /diagram-runtime\.js/);
 assert.match(html, /Evidence \+ context/);
 assert.match(html, /<title>Pilot documentation<\/title>/);
+assert.match(html, /name="description" content="Synthetic evidence"/);
+assert.match(html, /name="bijux:review_scope" content="Synthetic example"/);
 assert.match(html, /class="table-align-right"/);
 assert.match(html, /<track kind="captions" src="clip\.vtt" srclang="en" label="English">/);
 assert.deepEqual(await readFile(resolve(project, 'artifacts/site/clip.mp4')), video);
