@@ -9,3 +9,8 @@ This synthetic page exercises a pinned Bijux UI image.
 A cited statement.[^source]
 
 [^source]: Synthetic source detail.
+
+```mermaid
+flowchart LR
+A[Evidence] --> B[Evidence + context]
+```

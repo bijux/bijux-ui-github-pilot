@@ -3,7 +3,7 @@ import { spawnSync } from 'node:child_process';
 import { cp, mkdir, readFile, writeFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
 
-const image = 'ghcr.io/bijux/bijux-ui@sha256:2861da263a2029c39f4dc087ef3bd634a497941964da6f2cca7246eb33b3d8be';
+const image = 'ghcr.io/bijux/bijux-ui@sha256:4e4ee893dfcbf7646ca5252921dcd2c0fe232f95f85c262a202539ab16984fb7';
 const project = resolve('artifacts/project');
 await mkdir(resolve(project, 'artifacts'), { recursive: true });
 await cp('docs', resolve(project, 'docs'), { recursive: true });
@@ -23,6 +23,9 @@ assert.equal(check.status, 0, check.stderr);
 const html = await readFile(resolve(project, 'artifacts/site/index.html'), 'utf8');
 assert.match(html, /aria-label="Footnote 1"/);
 assert.match(html, /Synthetic source detail/);
+assert.match(html, /language-mermaid/);
+assert.match(html, /diagram-runtime\.js/);
+assert.match(html, /Evidence \+ context/);
 await writeFile(resolve(project, 'docs/index.md'), '# Changed after build\n');
 const stale = run(['check', '--project', '/project', '--site', 'artifacts/site']);
 assert.notEqual(stale.status, null);
