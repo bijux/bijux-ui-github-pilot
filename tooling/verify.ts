@@ -1,9 +1,9 @@
 import assert from 'node:assert/strict';
 import { spawnSync } from 'node:child_process';
-import { cp, mkdir, writeFile } from 'node:fs/promises';
+import { cp, mkdir, readFile, writeFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
 
-const image = 'ghcr.io/bijux/bijux-ui@sha256:97c1846bb665c660c353b6406251c6ad6658d9ff73c6d8410b476f5f726e31cd';
+const image = 'ghcr.io/bijux/bijux-ui@sha256:2861da263a2029c39f4dc087ef3bd634a497941964da6f2cca7246eb33b3d8be';
 const project = resolve('artifacts/project');
 await mkdir(resolve(project, 'artifacts'), { recursive: true });
 await cp('docs', resolve(project, 'docs'), { recursive: true });
@@ -20,6 +20,9 @@ const build = run(['build', '--project', '/project', '--output', 'artifacts/site
 assert.equal(build.status, 0, build.stderr);
 const check = run(['check', '--project', '/project', '--site', 'artifacts/site']);
 assert.equal(check.status, 0, check.stderr);
+const html = await readFile(resolve(project, 'artifacts/site/index.html'), 'utf8');
+assert.match(html, /aria-label="Footnote 1"/);
+assert.match(html, /Synthetic source detail/);
 await writeFile(resolve(project, 'docs/index.md'), '# Changed after build\n');
 const stale = run(['check', '--project', '/project', '--site', 'artifacts/site']);
 assert.notEqual(stale.status, null);
