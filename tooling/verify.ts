@@ -3,7 +3,7 @@ import { spawnSync } from 'node:child_process';
 import { cp, mkdir, readFile, writeFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
 
-const image = 'ghcr.io/bijux/bijux-ui@sha256:523bca0eb9cf168018133437ad4b976605f154dd27f52f3f7641f0f8383ad773';
+const image = 'ghcr.io/bijux/bijux-ui@sha256:e71f4ac7942610b2cae22e354d546119ef7f38a5a3756807a43cd62a72080846';
 const project = resolve('artifacts/project');
 await mkdir(resolve(project, 'artifacts'), { recursive: true });
 await cp('docs', resolve(project, 'docs'), { recursive: true });
