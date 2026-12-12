@@ -14,6 +14,8 @@ A cited statement.[^source]
 | --- | ---: |
 | Example | 1 |
 
+<video controls aria-label="Synthetic clip" src="clip.mp4"></video>
+
 ```mermaid
 flowchart LR
 A[Evidence] --> B[Evidence + context]
