@@ -14,7 +14,7 @@ A cited statement.[^source]
 | --- | ---: |
 | Example | 1 |
 
-<video controls aria-label="Synthetic clip" src="clip.mp4"></video>
+<video controls aria-label="Synthetic clip" src="clip.mp4"><track kind="captions" src="clip.vtt" srclang="en" label="English"></video>
 
 ```mermaid
 flowchart LR
