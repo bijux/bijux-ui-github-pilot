@@ -4,4 +4,4 @@ This isolated, non-production project tests a limited Bijux UI candidate against
 
 The pinned candidate includes browser diagram admission hardening. Its use remains limited to this synthetic fixture; it is not qualified for deployment.
 
-The manually dispatched legacy baseline checks the canonical standards snapshot in an isolated Linux runner. It does not modify the standards repository or establish parity with the candidate.
+The manually dispatched legacy baseline checks the canonical standards snapshot in an isolated Linux runner. Its browser-only diagnostic records the matrix separately and does not replace the full gate. Neither mode modifies the standards repository or establishes parity with the candidate.

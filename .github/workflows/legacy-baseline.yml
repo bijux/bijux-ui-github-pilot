@@ -1,5 +1,12 @@
 name: Legacy baseline
-on: workflow_dispatch
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: Full gate or browser-only diagnostic
+        type: choice
+        options: [full, browser-diagnostic]
+        default: full
 permissions:
   contents: read
 jobs:
@@ -17,6 +24,8 @@ jobs:
         with:
           python-version: '3.13'
       - run: node tooling/legacy.ts
+        env:
+          BIJUX_BASELINE_MODE: ${{ inputs.mode }}
       - if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:

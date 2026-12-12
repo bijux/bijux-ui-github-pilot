@@ -4,6 +4,8 @@ import { mkdir } from 'node:fs/promises';
 import { resolve } from 'node:path';
 
 const reference = '38f42c94bd0219c828083096673895790546d669';
+const mode = process.env.BIJUX_BASELINE_MODE ?? 'full';
+if (mode !== 'full' && mode !== 'browser-diagnostic') throw new Error('unknown baseline mode');
 const root = resolve('artifacts/reference-std');
 await mkdir('artifacts', { recursive: true });
 execFileSync('git', ['clone', '--filter=blob:none', '--no-checkout', 'https://gitlab.com/bijux-oss/bijux-std.git', root], { stdio: 'inherit' });
@@ -18,4 +20,26 @@ run('npm', ['--prefix', 'artifacts/bijux-docs/node-runtime', 'exec', '--', 'play
   ...process.env, PLAYWRIGHT_BROWSERS_PATH: resolve(root, 'artifacts/bijux-docs/playwright/browsers'),
   npm_config_cache: resolve(root, 'artifacts/bijux-docs/npm-cache'),
 });
-run('make', ['ui-test-navigation']);
+if (mode === 'full') {
+  run('make', ['ui-test-navigation']);
+} else {
+  process.stdout.write('Diagnostic only: the separate legacy unit gate remains required.\n');
+  run('make', ['ui-test-fixtures']);
+  const env = {
+    ...process.env, BIJUX_UI_FULL_GATE: '1',
+    PLAYWRIGHT_BROWSERS_PATH: resolve(root, 'artifacts/bijux-docs/playwright/browsers'),
+    NPM_CONFIG_CACHE: resolve(root, 'artifacts/bijux-docs/npm-cache'),
+  };
+  let failures = 0;
+  for (const [config, artifactRoot] of [
+    ['tests/bijux-docs/playwright.navigation.config.js', undefined],
+    ['tests/bijux-docs/playwright.drawer.config.js', resolve(root, 'artifacts/bijux-docs/drawer-playwright')],
+  ]) {
+    try {
+      run('npm', ['--prefix', 'artifacts/bijux-docs/node-runtime', 'exec', '--', 'playwright', 'test', '--config', config!], {
+        ...env, ...(artifactRoot ? { BIJUX_UI_ARTIFACT_ROOT: artifactRoot } : {}),
+      });
+    } catch { failures += 1; }
+  }
+  if (failures) throw new Error(`${failures} browser diagnostic suites failed`);
+}
