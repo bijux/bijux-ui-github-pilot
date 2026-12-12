@@ -13,6 +13,10 @@ This synthetic page exercises a pinned Bijux UI image.
 
 A cited statement.[^source]
 
+```html
+<script>synthetic & example</script>
+```
+
 [^source]: Synthetic source detail.
 
 | Source | Count |
