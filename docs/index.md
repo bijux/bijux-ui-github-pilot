@@ -10,6 +10,10 @@ A cited statement.[^source]
 
 [^source]: Synthetic source detail.
 
+| Source | Count |
+| --- | ---: |
+| Example | 1 |
+
 ```mermaid
 flowchart LR
 A[Evidence] --> B[Evidence + context]
