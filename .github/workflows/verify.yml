@@ -15,3 +15,4 @@ jobs:
       - run: node tooling/verify-source.ts
       - run: node tooling/verify-upstream.ts
       - run: node --test tests/verify-source.test.ts
+      - run: node --test tests/prepare-source-refresh.test.ts
