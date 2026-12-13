@@ -1,5 +1,5 @@
-name: Candidate consumer
-on: [push, workflow_dispatch]
+name: Frozen hub source
+on: [pull_request, push, workflow_dispatch]
 permissions:
   contents: read
 jobs:
@@ -12,4 +12,6 @@ jobs:
       - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
         with:
           node-version: '24'
-      - run: node tooling/verify.ts
+      - run: node tooling/verify-source.ts
+      - run: node tooling/verify-upstream.ts
+      - run: node --test tests/verify-source.test.ts

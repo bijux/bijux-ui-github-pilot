@@ -1,0 +1,446 @@
+{
+  "schema": 1,
+  "repository": "https://github.com/bijux/bijux.github.io",
+  "revision": "85651619bfb80388d0f3da94524d249fdbf56c93",
+  "docsStandardRevision": "9ad8ad4b915ba64f26efc8bc367dee54e32512c5",
+  "files": [
+    {
+      "path": "docs/assets/bijux_icon.png",
+      "mode": "100644",
+      "gitBlob": "4445a7b74e06158798b8e8bd1b85ff8142ea60bb",
+      "sha256": "8b0f7851d7a2c9fe3adef8638af58f395cda37d12eee720c82965c3bab735f7b"
+    },
+    {
+      "path": "docs/assets/bijux_logo_hq.png",
+      "mode": "100644",
+      "gitBlob": "fb5dc05e3ecf37a9788411edba9aee79daceddb1",
+      "sha256": "92d45837e0c2a9cd68d3db74e131f829e519b6416a34ef36408ac79b47c94223"
+    },
+    {
+      "path": "docs/assets/bijux_logo.png",
+      "mode": "100644",
+      "gitBlob": "4aab7382249b222fdcb6fd0d0851cb37068c4215",
+      "sha256": "a6c7cae1ce559fd2813f5b5aa10331a0c41b805ea04907a387e0acfb9a40da49"
+    },
+    {
+      "path": "docs/assets/javascripts/external-links.js",
+      "mode": "100644",
+      "gitBlob": "0d1cf9703c726011db0295d17d7e2f98584297ee",
+      "sha256": "047550188d0c242ad8b0e749d9b4d2f5b215435530aa531c9a6467a18bb48954"
+    },
+    {
+      "path": "docs/assets/javascripts/material-search.276df314ce6f8caef505d97be62d859022c7f5314a2411702d19775b093a2f83.js",
+      "mode": "100644",
+      "gitBlob": "38a13df2ece056b47a2534ed30439c8bbd4480a0",
+      "sha256": "276df314ce6f8caef505d97be62d859022c7f5314a2411702d19775b093a2f83"
+    },
+    {
+      "path": "docs/assets/javascripts/mermaid-init.js",
+      "mode": "100644",
+      "gitBlob": "9b36aeb056ae495c51d8d7daf75c16b0ae4f6cc3",
+      "sha256": "cfb51a5f8b3e956a5feec53d811af1d585fe2af033b243ef67a5417dc69ed64f"
+    },
+    {
+      "path": "docs/assets/javascripts/navigation-sync.js",
+      "mode": "100644",
+      "gitBlob": "8505d9b187ad2b9733385ed19a0237057bc6816d",
+      "sha256": "1f4e2527242ea4b7895b3e249183672a20698209735eb0b390beb9909aab6678"
+    },
+    {
+      "path": "docs/assets/javascripts/shell/bootstrap.js",
+      "mode": "100644",
+      "gitBlob": "4b1f7f4eb1d0dfba505d0dd5f17ea0f577aea007",
+      "sha256": "59477074ab9975592f45a8cbd772d6da3a850f8247befbf901d9201a46bb7631"
+    },
+    {
+      "path": "docs/assets/javascripts/shell/content-reflow.js",
+      "mode": "100644",
+      "gitBlob": "40c405ff0d531a3abf1d25abff743ba4289d640b",
+      "sha256": "7baa024ef0fc5b6d6e6583265ab34b2a2222ecfe7644c90c32bca50fea8c48b3"
+    },
+    {
+      "path": "docs/assets/javascripts/shell/detail-tabs.js",
+      "mode": "100644",
+      "gitBlob": "da1b632168d8c49b89b87c9d30ff4131eb05bab3",
+      "sha256": "e4236b86d44b9a745734a32591edb8f393e1af0ae18f864dda3f1dbb3b8f504c"
+    },
+    {
+      "path": "docs/assets/javascripts/shell/nav-reveal.js",
+      "mode": "100644",
+      "gitBlob": "93e4abf9c460f1fee955ff39cf139822adc76ea8",
+      "sha256": "465b42a2e85bc00965f681dc74256122fd5723e30acba4430789b9b7e8c64843"
+    },
+    {
+      "path": "docs/assets/javascripts/shell/nav-state.js",
+      "mode": "100644",
+      "gitBlob": "4863fe8bcbfa6c0d605a9da2e127d9659355a961",
+      "sha256": "f4e7f5761a3f56a14d7bc8a69d6aac78cd9921ea84b8c03d7c2a32009f3aa8d1"
+    },
+    {
+      "path": "docs/assets/javascripts/shell/search-recovery.js",
+      "mode": "100644",
+      "gitBlob": "a7b3340e20b43c6055f092c14f51a7126a26388e",
+      "sha256": "d52fd252d55e67c45c1df3113115aef7878ac43339866f9dc25b10ac2d73124c"
+    },
+    {
+      "path": "docs/assets/javascripts/shell/theme-persistence.js",
+      "mode": "100644",
+      "gitBlob": "e880b34c289599013a4848f19f4842e7e9931b1e",
+      "sha256": "959e5b3e5d513a78950f71f8706cc76eecc09f1e897269f572833dee4daff4b3"
+    },
+    {
+      "path": "docs/assets/javascripts/shell/viewport-profile.js",
+      "mode": "100644",
+      "gitBlob": "103caba777a081e0f2a488a7a4b6684fb959d5e7",
+      "sha256": "de051151e878a57253ca843cb3ac8a953e7316e952c556a29b375e9aadeaefde"
+    },
+    {
+      "path": "docs/assets/javascripts/vendor/mermaid-11.17.2.min.js",
+      "mode": "100644",
+      "gitBlob": "b3675c67f02062060bf91db7fe2922ab257e8fe7",
+      "sha256": "396652af2e260036351dd21ab7151a6f1817b87528720eb83c88f9d1cde2d8ec"
+    },
+    {
+      "path": "docs/assets/javascripts/vendor/mermaid-11.17.2.min.js.LEGAL.txt",
+      "mode": "100644",
+      "gitBlob": "3c7fbf08694c4152233383d584be3ff2e7fbc3d9",
+      "sha256": "45565431e698aca64d6ff1ebc56d923254046116099248f7978498b9029cd6a4"
+    },
+    {
+      "path": "docs/assets/javascripts/vendor/mermaid-11.6.0.min.js",
+      "mode": "100644",
+      "gitBlob": "6e12566eb7c70c8b5b0599f58411339630f8eee9",
+      "sha256": "3a93016a73dc82ba890d919f9bbb176f3da9d98341650c0b517f2595cc68fef8"
+    },
+    {
+      "path": "docs/assets/javascripts/vendor/THIRD-PARTY-LICENSES.txt",
+      "mode": "100644",
+      "gitBlob": "408740677572a0a2d9e0e4d739d34aee54efa002",
+      "sha256": "b1a1c2ec5b21441701338b87c192c9afad3b932725590c7bf03f0534c7f29189"
+    },
+    {
+      "path": "docs/assets/site-icons/apple-touch-icon-precomposed.png",
+      "mode": "100644",
+      "gitBlob": "7f5c9a85828e409d4747bc29a4a9239ca1e52938",
+      "sha256": "12db5d3ae8a643027a9bc9a06ddc46319ad253312300c3d57b9830d561b32edc"
+    },
+    {
+      "path": "docs/assets/site-icons/apple-touch-icon.png",
+      "mode": "100644",
+      "gitBlob": "7f5c9a85828e409d4747bc29a4a9239ca1e52938",
+      "sha256": "12db5d3ae8a643027a9bc9a06ddc46319ad253312300c3d57b9830d561b32edc"
+    },
+    {
+      "path": "docs/assets/site-icons/favicon.ico",
+      "mode": "100644",
+      "gitBlob": "5a525df71e256e771b4a263e9c6d738d42e2ad03",
+      "sha256": "3b02a44e816640fab17584671fcb698d1e3b06131432e1dad44d8402a8d80fea"
+    },
+    {
+      "path": "docs/assets/styles/00-tokens.css",
+      "mode": "100644",
+      "gitBlob": "edd521cb721e936ed6533d86aa53fcc2860072da",
+      "sha256": "cfebc03d2cb8e743aa70944512dc8070f6e92e186de7f6ce6aecf38e706e447b"
+    },
+    {
+      "path": "docs/assets/styles/01-theme.css",
+      "mode": "100644",
+      "gitBlob": "2fac178f4f1499ad12f2f4dbcf3f93e1b5dcc59a",
+      "sha256": "b86fd59825e745d3158e52dac3b762f7c2378588b2fddf7a1e0775be41788564"
+    },
+    {
+      "path": "docs/assets/styles/02-layout.css",
+      "mode": "100644",
+      "gitBlob": "59ec472ad5eb778c6f2deb21184a3380e951b201",
+      "sha256": "b5c2da8889d4bc821399d1ea82e28162a005f41b79c8f85a8bf8cf312a88cf2a"
+    },
+    {
+      "path": "docs/assets/styles/03-header.css",
+      "mode": "100644",
+      "gitBlob": "efd8325065a34c6ad84e9699066157eab57c0baa",
+      "sha256": "c8ecbbc1bfe5afe5751b0769b2fa04ca862afd696c7a851cc63fae1698786d00"
+    },
+    {
+      "path": "docs/assets/styles/04-nav.css",
+      "mode": "100644",
+      "gitBlob": "1eecacc613160b97ceeac3d489288d0e961aa974",
+      "sha256": "98a3f4a0fef99cad9c044f2822459d20994801146bed359cacac87245810d1f6"
+    },
+    {
+      "path": "docs/assets/styles/05-content.css",
+      "mode": "100644",
+      "gitBlob": "ed1949ea922cf3ef6ff7c7c064accdb03fea3f6a",
+      "sha256": "5efbddd5f4d1ce2cbf11e56bcd77aea4f38a945cef23ed40edd8f57c08b92305"
+    },
+    {
+      "path": "docs/assets/styles/06-components.css",
+      "mode": "100644",
+      "gitBlob": "a444a7ef0750f7791ceafc8ffe17e1218b052b40",
+      "sha256": "3f800b8bb0c6fce0fed469ecd0746299d6b4099113155e5b0d1ba01864bd29b0"
+    },
+    {
+      "path": "docs/assets/styles/07-utilities.css",
+      "mode": "100644",
+      "gitBlob": "5a846c886ddb4c969ee4e289709670baba4f65fd",
+      "sha256": "55018003aa2a6e022180765841105879be5b3c6c4e015e95545048ff61194cdc"
+    },
+    {
+      "path": "docs/assets/styles/08-responsive.css",
+      "mode": "100644",
+      "gitBlob": "95d55b4f2bbf6951efc8708324bca51f4833e742",
+      "sha256": "f2e45cf95c1b8964369631a72759edc445320a49c9818c6e89ef5b16296ca949"
+    },
+    {
+      "path": "docs/assets/styles/extra.css",
+      "mode": "100644",
+      "gitBlob": "ed721ff8e59c17b6548b7189c8bb86a449a747e7",
+      "sha256": "350dcc4a0e03061b814d8a138e14aa185b022aa6d99f8d441c8b57c3aeeda5d1"
+    },
+    {
+      "path": "docs/index.md",
+      "mode": "100644",
+      "gitBlob": "84156f6cc4da81f58ef123bc39f65df306a0c741",
+      "sha256": "68c206a8bf835bf3106e06d7c85c5ffdcc229b5147727b6ed3bfb09fcc3119d6"
+    },
+    {
+      "path": "docs/infrastructure/governance-model/index.md",
+      "mode": "100644",
+      "gitBlob": "6979c4cb58a489f7451c30c0860c40568906f64b",
+      "sha256": "ff9a4f3786f7d765dad0752c5b9c075188a1fabdd735b0174c8d0c95714da776"
+    },
+    {
+      "path": "docs/infrastructure/index.md",
+      "mode": "100644",
+      "gitBlob": "8ab23bd3dbeb9a0a955132537b2f6f9d29d00fdd",
+      "sha256": "5cfdbad8b9291570d49be0c7ebabd312ba7d71d8d81276bf1d5e846013c7acec"
+    },
+    {
+      "path": "docs/infrastructure/repository-coverage/index.md",
+      "mode": "100644",
+      "gitBlob": "70298b2d0083dc9e23069decfe0cb66cdff25bdd",
+      "sha256": "e051f70ec1a198b6fd300484a413db78982905ae31154e0cc2af736dd92f80aa"
+    },
+    {
+      "path": "docs/learning/index.md",
+      "mode": "100644",
+      "gitBlob": "bba032112162f5513e31a018df442d131054b135",
+      "sha256": "1d81e7004e7b2711ce6b7b35736b242dd62029fd91f4ba8899a2c26e8cf90b6e"
+    },
+    {
+      "path": "docs/learning/python-programming/index.md",
+      "mode": "100644",
+      "gitBlob": "40a1ba96bdc40ec4f82cac2f84a6ee74f80c73b2",
+      "sha256": "a78501af421d0f4723b153e128d39da5c43ab5d026853ba46148b04003128c67"
+    },
+    {
+      "path": "docs/learning/reproducible-research/index.md",
+      "mode": "100644",
+      "gitBlob": "139b001de8257b64a4ee4f2c740418ec406f8e1f",
+      "sha256": "5760a5011152791613c747a53e798ccbc2301bb64936d0f2f5d8cba46c30ee4e"
+    },
+    {
+      "path": "docs/overrides/main.html",
+      "mode": "100644",
+      "gitBlob": "bbbe414f8ea41d169bcf3ee60507df1f5fff7a15",
+      "sha256": "636a3e34a5c432f1ef786c420081e615c155e539b0db12aa610480991cab71be"
+    },
+    {
+      "path": "docs/overrides/partials/bijux-nav.html",
+      "mode": "100644",
+      "gitBlob": "11e4ed8685f8101229524455563e8349db447944",
+      "sha256": "7a22ffa6d36644e2e0b17267199b5ad16db2bc0b506f46b274beddb637cfaace"
+    },
+    {
+      "path": "docs/overrides/partials/footer-profile-links.html",
+      "mode": "100644",
+      "gitBlob": "0eb57b0bd6a88a7ff037c48676c10b069f349e4f",
+      "sha256": "169c0992a24ee6dc0ace82f2ba5ab6700de71301f8edc87695ee9a8a249f8167"
+    },
+    {
+      "path": "docs/overrides/partials/footer.html",
+      "mode": "100644",
+      "gitBlob": "2322ec728360cf494ec0af0d89413ca90ea54ae8",
+      "sha256": "6b2515f932f13efdcd23a3102efe6db4a0fe8613e30229b5d15defe913241f36"
+    },
+    {
+      "path": "docs/overrides/partials/header.html",
+      "mode": "100644",
+      "gitBlob": "73811a36b3ddf7a870c518d3f00b457b63a404fa",
+      "sha256": "f717c2ac9f8b743631e35dc5e59fc486fe6e05b5539433a25533a59fdcc414db"
+    },
+    {
+      "path": "docs/overrides/partials/javascripts/base.html",
+      "mode": "100644",
+      "gitBlob": "24f5e54228f020dd6b50528872785fb6d2a52800",
+      "sha256": "c8515cf70b0cc7a2cb055573d03a8aeb11c66aad554df649ac1ab19977cf3d51"
+    },
+    {
+      "path": "docs/overrides/partials/javascripts/palette.html",
+      "mode": "100644",
+      "gitBlob": "01895058afc66bce412219ee673bbd5306b33588",
+      "sha256": "12396c6aa175c26a7c2cf6f5b8db980ca96f2bf641e9f087f9d421e4afe700c8"
+    },
+    {
+      "path": "docs/overrides/partials/logo.html",
+      "mode": "100644",
+      "gitBlob": "e46cbcd16a137ce2363f98586c3ddca6e777a5fa",
+      "sha256": "14ef434c780b5c19871ca0f3f0d449f98ce999a448ff7c511752770daa9cef9e"
+    },
+    {
+      "path": "docs/overrides/partials/nav-item.html",
+      "mode": "100644",
+      "gitBlob": "b597ed95f5cfa622303e42fac64c9e5bb426c3c7",
+      "sha256": "9b3f63f187af8910bb8e0492d7fe6a4e5fcc1b7d3ecfc3ab25898f9af2ac98d0"
+    },
+    {
+      "path": "docs/overrides/partials/nav.html",
+      "mode": "100644",
+      "gitBlob": "ed4034864c4ea58547a5a1c8382d47b80e0dceb1",
+      "sha256": "9272069ca6847dcb019a95975c5b6b76c7dad385e05255c81e204d6be4cbf542"
+    },
+    {
+      "path": "docs/overrides/partials/search.html",
+      "mode": "100644",
+      "gitBlob": "0afed83b979cfdd1b7c46688ae5b684b68718db2",
+      "sha256": "1f9a02106f276b185dd72cdb1d1430b391418504e1fbd90ecc4cf23b9811901a"
+    },
+    {
+      "path": "docs/overrides/partials/source.html",
+      "mode": "100644",
+      "gitBlob": "cce7cb340ff4d982a165bd9e8e569932f72c0903",
+      "sha256": "bb84852011ed775a285b6489993dc75448db14a5401d4a5623b94c1e744203b7"
+    },
+    {
+      "path": "docs/platform/applied-domains/index.md",
+      "mode": "100644",
+      "gitBlob": "8777bed630098040bb1e8cdcbb38cf429e62fbd9",
+      "sha256": "325f10ba4dc2fcdbfc976e9735edb3e295824e54213b80ded69620a043a35ad4"
+    },
+    {
+      "path": "docs/platform/delivery-surfaces/index.md",
+      "mode": "100644",
+      "gitBlob": "4cb3d8f76ef90dd4bfeedebe8535931a204e0ab3",
+      "sha256": "caf8c0590650cbec4ffbcbf85a76812114dc04a8dadef90622bb9d2529f0c78f"
+    },
+    {
+      "path": "docs/platform/documentation-network/index.md",
+      "mode": "100644",
+      "gitBlob": "736992d64d532c0284dd5f375998ab0de01bff42",
+      "sha256": "6c213ed05f5b8f23446e96ec037833e0b3468c317a907b47c275248fca42c2d1"
+    },
+    {
+      "path": "docs/platform/index.md",
+      "mode": "100644",
+      "gitBlob": "0ebe2dea2da320367d3dbea64e71c32685f465ac",
+      "sha256": "5bf333eeab529274260ad429e3752538b5ad8613e7b71eaf7fdcd83abc886717"
+    },
+    {
+      "path": "docs/platform/operational-assurance/index.md",
+      "mode": "100644",
+      "gitBlob": "9a22b921bbf356fb8bbced55e7c0f7d873b2a51a",
+      "sha256": "164f76b00d63b88aed2a6fa36ddd762620f8524b80d877c4930567bec512e1b9"
+    },
+    {
+      "path": "docs/platform/publication-integrity/index.md",
+      "mode": "100644",
+      "gitBlob": "ad44004fba71981c489c7a2ebaf1068587a12561",
+      "sha256": "0df0b4e3bb67a165cd9a5da6d94115e0c00978bcf9ba8edf8993145cc1fa961c"
+    },
+    {
+      "path": "docs/platform/security-model/index.md",
+      "mode": "100644",
+      "gitBlob": "d10ae4bfd6292abed73a5c5176b4941a86b51dfc",
+      "sha256": "dba32b19b04d836ac0ebf998afd06b7e9a5331bbb18b2598b65ec097cc1c25ef"
+    },
+    {
+      "path": "docs/platform/system-map/index.md",
+      "mode": "100644",
+      "gitBlob": "91a11d5b9e8dd3a5bf6ddbfc2f4bd305bd071a67",
+      "sha256": "387cafbfade3be7769d645e06e9d5151c6cf26dee99746731e1c0e2422b79d72"
+    },
+    {
+      "path": "docs/platform/work-qualities/index.md",
+      "mode": "100644",
+      "gitBlob": "a364a8b723c253d29fd1a03e0eadb9665829a117",
+      "sha256": "3986900cc5cf647c8293232794ab8d1a31aeab2b0eefc0b966a809fb1f334d2f"
+    },
+    {
+      "path": "docs/projects/bijux-atlas/index.md",
+      "mode": "100644",
+      "gitBlob": "4a10ceb9225f109c60efdce3a0403c9331834cbb",
+      "sha256": "8d59f093450898afd8d90d837260277d99ce93b7855c4f004bb15bddd5d5dad7"
+    },
+    {
+      "path": "docs/projects/bijux-canon/index.md",
+      "mode": "100644",
+      "gitBlob": "6b3b6cc1360e7af10ee3ab1178a07d4cec918fba",
+      "sha256": "5b49a56e1e9531f046fd8b3346972e974a639ff3ed62cb294d44555b9b402393"
+    },
+    {
+      "path": "docs/projects/bijux-core/index.md",
+      "mode": "100644",
+      "gitBlob": "9959ed0fd41064b70d41cfe3b269bff8dbf12c24",
+      "sha256": "e1cf2a52193f4371af6f835bc35a4e65c2c5251bf5e61eb3f0b2987a77eae8fc"
+    },
+    {
+      "path": "docs/projects/bijux-gnss/index.md",
+      "mode": "100644",
+      "gitBlob": "093a93d7c2542756fc2ae1f12256663d00c20c45",
+      "sha256": "9004972993ae4ed5cc7851e5286fb0d8a5928be54ff9599a51a8696f3ec85457"
+    },
+    {
+      "path": "docs/projects/bijux-phylogenetics/index.md",
+      "mode": "100644",
+      "gitBlob": "505bfd8e7e6a078b495f21624561909bc2e7a9c7",
+      "sha256": "224b9f166d555492a385dced1f63da479fccb653c9387210afc13d02f4ee04d7"
+    },
+    {
+      "path": "docs/projects/bijux-pollenomics/index.md",
+      "mode": "100644",
+      "gitBlob": "2d94adff0f02d346e1ed0c1a1eadfd50d369e643",
+      "sha256": "2ca570ba9c54062bd4055541e5e739601f39f1049a31e18a6cbdc3ae8ee8b4eb"
+    },
+    {
+      "path": "docs/projects/bijux-proteomics/index.md",
+      "mode": "100644",
+      "gitBlob": "de8a3077b778129a629dd9366b0d842d1e491b35",
+      "sha256": "a61c8613101d95f98b56994e12834adc69fdd6c8d394730701c42e8e61cc9bc5"
+    },
+    {
+      "path": "docs/projects/index.md",
+      "mode": "100644",
+      "gitBlob": "19140b6c35d2ff929c215c80c6de1780a04848f8",
+      "sha256": "54f069617ffac6658a58c0d0a64fd35c4a2c92b703ea4cb22cbc6904e56a3e25"
+    },
+    {
+      "path": "docs/standards/index.md",
+      "mode": "100644",
+      "gitBlob": "039347f16314d8f965f582f7004973d03991ab6f",
+      "sha256": "a11cbcf92011ac5c2abc531e5bd07f25cfbddf3c84638e17bd876117d3d379c5"
+    },
+    {
+      "path": "docs/standards/promotion-model/index.md",
+      "mode": "100644",
+      "gitBlob": "996f4b76dd2edad2177588d890e9d5c980cdf610",
+      "sha256": "d8fcf5fd1cf57c07aa612f3bd5de5d87117549dabed24c4b5bd3ddcb8ab0a223"
+    },
+    {
+      "path": "docs/standards/shared-surfaces/index.md",
+      "mode": "100644",
+      "gitBlob": "a006e7b2a14362d5a6c9ed455d841422718f1d30",
+      "sha256": "f8ff5b6fc05219d79be8ab94e359284a14ae033daaf8cb12fdd88bfa8036e872"
+    },
+    {
+      "path": "mkdocs.shared.yml",
+      "mode": "100644",
+      "gitBlob": "85f6f664f32d92a17030f39dda14c4fe2b8cdee4",
+      "sha256": "609d834f43a86f0e42dcd6947f68a82d6ee60d48ecf8b8d06c36b1989c8fe44c"
+    },
+    {
+      "path": "mkdocs.yml",
+      "mode": "100644",
+      "gitBlob": "f94531f40c08acc4bcc848506422776b4562ccb6",
+      "sha256": "1180fdaab19b9aeff5b03ce9ba7d45a24e4b9e94bc31332efe74e63359253397"
+    }
+  ]
+}
